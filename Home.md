@@ -1,1 +1,3 @@
-Welcome to the OpenSeed wiki!
+# What is OpenSeed?
+
+<need to edit this>
