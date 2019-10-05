@@ -1,4 +1,3 @@
-# General Design
 
 OpenSeed is broken up into module from the generic (put data, get data) to the specific Chat, Music, Images. Each with the idea of having public,private,and semi private functions to best serve the user. 
 
