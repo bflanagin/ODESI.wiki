@@ -6,7 +6,7 @@ OpenSeed is broken up into module from the generic (put data, get data) to the s
 
 **Private** This data is stored and encrypted using 3 separate encryption keys based on developer,app,and user. This data can be set to synchronized between servers or stored on a single server for extra security. (This would be useful for sensitive information like admin accounts, key storage) 
 
-** Semi-Private** This data is encrypted using only the users encryption key and by default synchronized between servers. This would be used for user logins and other data that needs to be known throughout the network but doesn't need to be public. 
+**Semi-Private** This data is encrypted using only the users encryption key and by default synchronized between servers. This would be used for user logins and other data that needs to be known throughout the network but doesn't need to be public. 
 
 Of course there are functions and services that break this mold a bit. The Chat interface would have the ability to be Public or Private based not on whether others can read the chat (they cant) but that it would follow the login from app to app (Public) or be locked to a single app (Private). Similarly, Data files such as Music and Images are considered Public and synchronized by default however; Images can be set private if they are connected to a chat room or designated by the app as needing to be private.
 
