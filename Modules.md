@@ -24,6 +24,11 @@ Current Modules
 * Account (needs to be renamed)
 * Verify (also needs to be renamed)
 
+New Modules
+
+* NFTs
+* Web Console
+
 Modules currently being rewritten
 
 * Seed_generator: Encryption and database sync
