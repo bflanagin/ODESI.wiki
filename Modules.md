@@ -11,7 +11,7 @@ Of course there are functions and services that break this mold a bit. The Chat 
 
 ---
 
-Each module returns data in a json formatted reply and sent to the server the same way. Regardless to whether this data is Private,Public, or Semi-Private the data is sent using encapsulated encryption and unencrypted on the server for storage (or not as the case may be).
+Each module returns data in a json formatted reply and sent to the server the same way. Regardless to whether this data is Private,Public, or Semi-Private the data is sent using encapsulated encryption and decrypted on the server for storage (or not as the case may be).
 
 ---
 
@@ -27,7 +27,6 @@ Current Modules
 Modules currently being rewritten
 
 * Seed_generator: Encryption and database sync
-
 * OpenSeed_Synchronizer
 * Setup: For easy roll-out of new servers
 
