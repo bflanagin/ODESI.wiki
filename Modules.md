@@ -26,7 +26,7 @@ Current Modules
 
 New Modules
 
-* NFTs
+* DAM (Digital Asset Management) 
 * Web Console
 
 Modules currently being rewritten
