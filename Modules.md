@@ -20,13 +20,14 @@ Current Modules
 * Steem_get
 * Steem_submit
 * OpenSeed_Music
+* OpenSeed_Chat
 * Account (needs to be renamed)
-* verify (also needs to be renamed)
+* Verify (also needs to be renamed)
 
 Modules currently being rewritten
 
 * Seed_generator: Encryption and database sync
-* OpenSeed_Chat
+
 * OpenSeed_Synchronizer
 * Setup: For easy roll-out of new servers
 
