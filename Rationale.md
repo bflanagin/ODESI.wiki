@@ -1,6 +1,6 @@
 **Plan for the future Live in the present**
 
-OpenSeed's aim is to create a "bridge" between local and web applications, between traditional storage and blockchains, between the future and the now. All while rewarding both the operators and the users through "Resource Credits" first engineered by developers on the STEEM block chain. These resource credits are what binds the individual applications together and gives a centralized means to reward users for continuing to use OpenSeed products.
+OpenSeed's aim is to create a "bridge" between local and web applications, between traditional storage and blockchains, between the future and the now. All while rewarding both the operators and the users through "Resource Credits" first engineered by developers on the steem block chain. These resource credits are what binds the individual applications together and gives a centralized means to reward users for continuing to use OpenSeed products.
 
 **Example:**
  
