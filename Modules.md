@@ -3,7 +3,7 @@ OpenSeed is broken up into module from the generic (put data, get data) to the s
 
 **Public** This data is stored on a publicly accessible database or blockchain. Any application can access and read this data but only the originator can edit it. This would be useful for long form data that doesn't contain sensitive information, but needs to be stored in a long term way.
 
-**Private** This data is stored and encrypted using 3 separate encryption keys based on developer,app,and user. This data can be set to synchronized between servers or stored on a single server for extra security. (This would be useful for sensitive information like admin accounts, key storage) 
+**Private** This data is stored and encrypted using 3 separate encryption keys based on developer,app,and user. This data can be set to synchronize between servers or stored on a single server for extra security. (This would be useful for sensitive information like admin accounts, key storage) 
 
 **Semi-Private** This data is encrypted using only the users encryption key and by default synchronized between servers. This would be used for user logins and other data that needs to be known throughout the network but doesn't need to be public. 
 
