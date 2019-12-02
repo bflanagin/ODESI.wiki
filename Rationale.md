@@ -10,9 +10,9 @@ Now this RC could be spent completely within the game but with OpenSeed this RC 
 
 *numbers will vary and only used for the example  
 
-**epilogue:**
+**Epilogue:**
 
-The connection requests go through and now the user has 5 more contact to network with when looking for jobs or facing tough issues. But, because the user database is also connected and synced between OpenSeed users he also has 2 new "friends" that he can communicate with and network through gaming. 
+The connection requests on the OpenSeed enabled professional site are accepted and now the user has 5 more contacts to build community with. But, because the user database is also connected and synced between OpenSeed users he also has 2 new "friends" that he can communicate with and network through gaming. 
 
 ---
 
