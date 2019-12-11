@@ -26,9 +26,11 @@ A chat session works in this order.
 
 If one of the users removes their consent from the chat the link is broken and chatting between the users isn't allowed until the link is re-established.
 
-NOTE: We will assume you have your accounts in order for the next section.
+NOTE: We will assume you have your accounts in order for the next section. 
 
-### POST method  
+### POST method
+
+
 
 
  
