@@ -2,7 +2,7 @@
 
 *Please refer to the the modules page for any definitions used in this document that may not be clear.*
 
-OpenSeed-chat is a lowest common denominator encrypted chat service for individuals and groups using the OpenSeed hierarchical setup. 
+OpenSeed-chat is a lowest common denominator encrypted chat service for individuals and groups using the OpenSeed hierarchical security setup.  
 
 ## Current implementation:
 
@@ -26,5 +26,9 @@ A chat session works in this order.
 
 If one of the users removes their consent from the chat the link is broken and chatting between the users isn't allowed until the link is re-established.
 
+NOTE: We will assume you have your accounts in order for the next section.
 
-   
+### POST method  
+
+
+ 
