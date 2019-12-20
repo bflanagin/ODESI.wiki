@@ -28,10 +28,16 @@ If one of the users removes their consent from the chat the link is broken and c
 
 NOTE: We will assume you have your accounts in order for the next section. 
 
-Almost all (soon to be all) functions in OpenSeed will return a json formatted response to a json formatted request 
-> Example: <br>{"act":"get_chat","appID":"'+str(OpenSeed.appId)+'","devID":"'+str(OpenSeed.devId)+'","uid":"'+username+'","account":"'+account+'","room":"'+username+','+account+'","last":"'+str(last)+'"}<br>
+Almost all (soon to be all) functions in OpenSeed will return a json formatted response to a json formatted request.
+ 
+Example: <br>
+>{"act":"get_chat","appID":"'+str(OpenSeed.appId)+'","devID":"'+str(OpenSeed.devId)+'","uid":"'+username+'","account":"'+account+'","room":"'+username+','+account+'","last":"'+str(last)+'"}<br>
+
 Will return: <br>
-{"index":<number>,"message":<encrypted data>,"date":<date>,"type":<type>}
+
+>{"index":number,"message":encrypted data,"date":date,"type":type}
+
+*The above is from the Godot library but the Qt version is very similar. The webapp version will need to be changed slightly due to security concerns.* 
 
 For ease-of-use the OpenSeed library shortens these calls to a simpler uniform function that spans the library regardless to the toolkit.
 
