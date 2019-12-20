@@ -38,7 +38,7 @@ The functions are a follows with a brief explanation of their task (if it isn't 
 
 * **register_chat(uid,username2)** : If the chatroom is created you must register to receive the key. 
 
-*Note: The above commands would best work in conjunction with each other where in you would check, then either register or start the chat depending on the response. It is kept separate for the rare cases when they might be useful as single functions.
+*Note: The above commands would best work in conjunction with each other where in you would check, then either register or start the chat depending on the response. It is kept separate for the rare cases when they might be useful as single functions.*
 
 * **send_chat(uid,username1, username2, message)** : Sends chat message to the appointed chatroom. The message is encrypted before sending the message and stored as a binary blob.
 
