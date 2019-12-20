@@ -31,7 +31,7 @@ NOTE: We will assume you have your accounts in order for the next section.
 Almost all (soon to be all) functions in OpenSeed will return a json formatted response to a json formatted request.
  
 Example: <br>
->{"act":"get_chat","appID":"'+str(OpenSeed.appId)+'","devID":"'+str(OpenSeed.devId)+'","uid":"'+username+'","account":"'+account+'","room":"'+username+','+account+'","last":"'+str(last)+'"}<br>
+>{"act":"get_chat","appID":"'+str(OpenSeed.appId)+'","devID":"'+str(OpenSeed.devId)+'","uid":"'+uid+'","username2":"'+username2+'","room":"'+username+','+username2+'","last":"'+str(last)+'"}<br>
 
 Will return: <br>
 
