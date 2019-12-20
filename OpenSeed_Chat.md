@@ -28,7 +28,27 @@ If one of the users removes their consent from the chat the link is broken and c
 
 NOTE: We will assume you have your accounts in order for the next section. 
 
-### POST method
+Almost all (soon to be all) functions in OpenSeed will return a json formatted response to a json formatted request for ease of use the OpenSeed library shortens these calls to a simpler uniform function that spans the library regardless to the toolkit.
+
+The functions are a follows with a brief explanation of their task (if it isn't obvious)
+
+* **check_chat(uid,username2)** : Checks for the existence and status of a chat room. These range from 0 - 3 with 0 meaning there is no chat room to 3 meaning the room is closed.
+
+* **start_chat(uid, username2)** : Initializes a chat between two users, using the uid of the first user to verify that the chat is indeed created by the owner of the account. This function creates the encryption key on the server for the users to share. 
+
+* **register_chat(uid,username2)** : If the chatroom is created you must register to receive the key. 
+
+*Note: The above commands would best work in conjunction with each other where in you would check, then either register or start the chat depending on the response. It is kept separate for the rare cases when they might be useful as single functions.
+
+* **send_chat(uid,username1, username2, message)** : Sends chat message to the appointed chatroom. The message is encrypted before sending the message and stored as a binary blob.
+
+* **get_chat(uid,username2)** : Gets chat for the selected users. 
+
+
+
+
+
+
 
 
 
