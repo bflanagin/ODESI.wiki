@@ -2,15 +2,15 @@ Current existing functions found in the OpenSeed_Account file. Not all these fun
 
 check_appID(appID,devID): Used to check the applications status on OpenSeed. If it returns true the application is free to use the service.
 
-check_devID(name): Used to access the developer account. 
+* check_devID(name): Used to access the developer account. 
 
-accountCheck(username,passphrase): Checks user accounts returns true if correct.
+* accountCheck(username,passphrase): Checks user accounts returns true if correct.
 
-create_user(username,passphrase,email): Creates Account based on the included criteria 
+* create_user(username,passphrase,email): Creates Account based on the included criteria 
 
-create_developer(devName,contactName,contactEmail,steem): Creates Developer account
+* create_developer(devName,contactName,contactEmail,steem): Creates Developer account
 
-create_app(devID,appName): Creates Application and associates it with the developer. 
+* create_app(devID,appName): Creates Application and associates it with the developer. 
 
-create_profile(theid,data1,data2,data3,data4,data5,thetype): Creates the long form profile for users,developers, and applications. Called after the ids have been created.
+* create_profile(theid,data1,data2,data3,data4,data5,thetype): Creates the long form profile for users,developers, and applications. Called after the ids have been created.
 
