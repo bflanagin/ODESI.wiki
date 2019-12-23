@@ -1,6 +1,6 @@
 Current existing functions found in the OpenSeed_Account file. Not all these functions are finalized and there will be changes while we work toward our first release. However, these should represent most of the major features.
 
-check_appID(appID,devID): Used to check the applications status on OpenSeed. If it returns true the application is free to use the service.
+* **check_appID(appID,devID)**: Used to check the applications status on OpenSeed. If it returns true the application is free to use the service.
 
 * **check_devID(name)**: Used to access the developer account. 
 
