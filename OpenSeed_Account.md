@@ -14,3 +14,7 @@ Current existing functions found in the OpenSeed_Account file. Not all these fun
 
 * **create_profile(theid,data1,data2,data3,data4,data5,thetype)**: Creates the long form profile for users,developers, and applications. Called after the ids have been created.
 
+* **add_history(userid,apppubId,data)** : Adds to the history record for the user
+
+* **get_history(userid,apppubId,count)** : Returns the history for a specific account. Optionally you may define a specific application and a total count.  
+
