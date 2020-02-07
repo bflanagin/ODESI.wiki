@@ -2,11 +2,18 @@ Current existing functions found in the OpenSeed_Account file. Not all these fun
 
 * **check_appID(appID,devID)**: Used to check the applications status on OpenSeed. If it returns true the application is free to use the service.
 
-* **check_devID(name)**: Used to access the developer account. 
+* **check_devID(name)**: Used to access the developer account. Misnomer this checks if the user is also a developer. 
 
 * **accountCheck(username,passphrase)**: Checks user accounts returns true if correct.
 
 * **create_user(username,passphrase,email)**: Creates Account based on the included criteria 
+
+> "https://api.openseed.solutions/account.py"
+
+``
+postdata = act=create, devid=devId, appid=appId, username=username, email=email, passphrase=passphrase, steemname=steemname
+``
+> returns = userid
 
 * **create_developer(devName,contactName,contactEmail,steem)**: Creates Developer account
 
