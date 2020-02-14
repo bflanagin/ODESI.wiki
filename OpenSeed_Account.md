@@ -15,6 +15,10 @@ postdata = act=create, devid=devId, appid=appId, username=username, email=email,
 ``
 > returns = userid
 
+example: using curl
+> curl curl --data "act=accountcheck&devid=<devID>&appid=<appid>&username=<username>&passphrase=<passphrase" https://api.openseed.solutions/account.py
+
+
 * **create_developer(devName,contactName,contactEmail,steem)**: Creates Developer account
 
 * **create_app(devID,appName)**: Creates Application and associates it with the developer. 
