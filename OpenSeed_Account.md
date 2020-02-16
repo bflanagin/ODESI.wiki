@@ -11,8 +11,6 @@ example: using curl
 
 * **create_user(username,passphrase,email)**: Creates Account based on the included criteria 
 
-> "https://api.openseed.solutions/account.py"
-
 example: using curl
 > curl --data "act=create&devid=<devID>&appid=<appid>&username=<username>&passphrase=<passphrase>&email=<email>" https://api.openseed.solutions/account.py
 
