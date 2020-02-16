@@ -7,14 +7,14 @@ Current existing functions found in the OpenSeed_Account file. Not all these fun
 * **account_check(username,passphrase)**: Checks user accounts returns true if correct.
 
 example: using curl
-> curl curl --data "act=accountcheck&devid=<devID>&appid=<appid>&username=<username>&passphrase=<passphrase" https://api.openseed.solutions/account.py
+> curl --data "act=accountcheck&devid=<devID>&appid=<appid>&username=<username>&passphrase=<passphrase" https://api.openseed.solutions/account.py
 
 * **create_user(username,passphrase,email)**: Creates Account based on the included criteria 
 
 > "https://api.openseed.solutions/account.py"
 
 example: using curl
-> curl curl --data "act=create&devid=<devID>&appid=<appid>&username=<username>&passphrase=<passphrase>&email=<email>" https://api.openseed.solutions/account.py
+> curl --data "act=create&devid=<devID>&appid=<appid>&username=<username>&passphrase=<passphrase>&email=<email>" https://api.openseed.solutions/account.py
 
 
 * **create_developer(devName,contactName,contactEmail,steem)**: Creates Developer account
